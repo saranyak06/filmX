@@ -1,0 +1,52 @@
+<!-- Language Selector Component (Copy this into nav-right div after search-btn) -->
+<div class="language-selector">
+    <button class="language-btn" id="languageBtn" aria-label="Select language">
+        <span class="lang-text">తెలుగు</span>
+        <svg class="lang-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+    </button>
+    <div class="language-dropdown" id="languageDropdown">
+        <div class="lang-option" data-lang="TE">
+            <div>
+                <div class="lang-name">తెలుగు</div>
+                <div class="lang-native">Telugu</div>
+            </div>
+        </div>
+        <div class="lang-option" data-lang="HI">
+            <div>
+                <div class="lang-name">हिंदी</div>
+                <div class="lang-native">Hindi</div>
+            </div>
+        </div>
+        <div class="lang-option" data-lang="TA">
+            <div>
+                <div class="lang-name">தமிழ்</div>
+                <div class="lang-native">Tamil</div>
+            </div>
+        </div>
+        <div class="lang-option" data-lang="ML">
+            <div>
+                <div class="lang-name">മലയാളം</div>
+                <div class="lang-native">Malayalam</div>
+            </div>
+        </div>
+        <div class="lang-option" data-lang="KN">
+            <div>
+                <div class="lang-name">ಕನ್ನಡ</div>
+                <div class="lang-native">Kannada</div>
+            </div>
+        </div>
+        <div class="lang-option" data-lang="EN">
+            <div>
+                <div class="lang-name">English</div>
+                <div class="lang-native">English</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Script tags to add at bottom (before main.js) -->
+<script src="js/language.js"></script>
+<script src="js/search.js"></script>

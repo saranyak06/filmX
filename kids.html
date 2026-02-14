@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids - FlimX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="dark">
+    <nav class="navbar scrolled">
+        <a href="index.html" class="logo">FlimX</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="movies.html">Movies</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="kids.html" class="active">Kids</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="btn-icon"><i class="fas fa-search"></i></button>
+            <button class="btn-icon" id="theme-toggle">🌙</button>
+        </div>
+    </nav>
+
+    <main class="main-content" style="padding-top: 100px;">
+        <section class="movie-row">
+            <h2 class="row-title">Kids Fun & Adventure</h2>
+            <div class="movie-grid" id="kids-grid">
+                <!-- Injected via script.js -->
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="video-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <iframe id="player-iframe" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        const kidsContent = [
+            { title: "Chhota Bheem", poster: "https://image.tmdb.org/t/p/w500/mwOT2RlIUlRlzBDihXE7jU9P5OO.jpg", youtubeId: "DX7WfE5-gHY", year: "2023", rating: "Kids" },
+            { title: "Mighty Little Bheem", poster: "https://image.tmdb.org/t/p/w500/bqMVEGn6BdCCHCwlAvuixWr3P6Q.jpg", youtubeId: "KS3P05hLqVw", year: "2022", rating: "Kids" },
+            { title: "Frozen II", poster: "https://image.tmdb.org/t/p/w500/pjeMs3yqRmfl3giJy4PMXWZTTPa.jpg", youtubeId: "Zi4LMpSDccc", year: "2019", rating: "Kids" },
+            { title: "Moana", poster: "https://image.tmdb.org/t/p/w500/4JeejGugONWpJkbnvL12hVoYEDa.jpg", youtubeId: "LKFuXETZUsI", year: "2016", rating: "Kids" }
+        ];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const grid = document.getElementById('kids-grid');
+            grid.innerHTML = kidsContent.map(item => createMovieHTML(item)).join('');
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Video Player - FlimX">
+    <title>Watch on FlimX</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body data-theme="dark" class="player-page">
+    <!-- Back Button -->
+    <button class="back-btn" onclick="history.back()" aria-label="Go back">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span>Back</span>
+    </button>
+
+    <!-- Video Player Section -->
+    <section class="video-player-section">
+        <div class="video-container" id="videoPlayerContainer">
+            <!-- YouTube iframe will be loaded here by youtube-player.js -->
+        </div>
+    </section>
+
+    <!-- Movie Information -->
+    <section class="movie-info" id="movieInfo">
+        <div class="info-container">
+            <h1 id="movieTitle" class="movie-title">Loading...</h1>
+            <div class="movie-meta">
+                <span class="rating" id="movieRating">PG-13</span>
+                <span class="year" id="movieYear">2024</span>
+                <span class="duration" id="movieDuration">2h 30m</span>
+            </div>
+            <p id="movieDescription" class="movie-description">Loading description...</p>
+
+            <div class="movie-actions">
+                <button class="btn btn-secondary" id="addToListBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    <span>Add to My List</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Content -->
+    <section class="related-content">
+        <div class="content">
+            <h2 class="row-title">More Like This</h2>
+            <div class="movie-grid" id="relatedMovies"></div>
+        </div>
+    </section>
+
+
+    <script src="js/movies.js"></script>
+    <script src="js/youtube-player.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

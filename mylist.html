@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My List - FlimX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="dark">
+    <nav class="navbar scrolled">
+        <a href="index.html" class="logo">FlimX</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="movies.html">Movies</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="mylist.html" class="active">My List</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="btn-icon"><i class="fas fa-search"></i></button>
+            <button class="btn-icon" id="theme-toggle">🌙</button>
+        </div>
+    </nav>
+
+    <main class="main-content" style="padding-top: 100px;">
+        <section class="movie-row">
+            <h2 class="row-title">My Watchlist</h2>
+            <div class="movie-grid" id="mylist-grid">
+                <!-- Injected via script.js -->
+                <p style="grid-column: 1/-1; text-align: center; color: var(--text-secondary); padding: 50px;">Your list
+                    is empty. Add some movies!</p>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="video-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <iframe id="player-iframe" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Use the movies array from script.js + some logic
+        document.addEventListener('DOMContentLoaded', () => {
+            // In a real app we'd use localStorage, but for now let's just show some recommended ones
+            const grid = document.getElementById('mylist-grid');
+            const myFavs = movies.slice(0, 3);
+            grid.innerHTML = myFavs.map(movie => createMovieHTML(movie)).join('');
+        });
+    </script>
+</body>
+
+</html>

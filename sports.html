@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports - FlimX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="dark">
+    <nav class="navbar scrolled">
+        <a href="index.html" class="logo">FlimX</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="sports.html" class="active">Sports</a></li>
+            <li><a href="#">My List</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="btn-icon"><i class="fas fa-search"></i></button>
+            <button class="btn-icon" id="theme-toggle">🌙</button>
+        </div>
+    </nav>
+
+    <main class="main-content" style="padding-top: 100px;">
+        <section class="movie-row">
+            <h2 class="row-title">Live Sports & Highlights</h2>
+            <div class="movie-grid" id="sports-grid">
+                <!-- Injected via script.js -->
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="video-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <iframe id="player-iframe" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Specific Sports Logic
+        const sportsContent = [
+            { title: "IPL 2024 Highlights", poster: "https://image.tmdb.org/t/p/w500/2rSRO2R7s0YiQqtkIJyKrDFgaIV.jpg", youtubeId: "Z2OI8x7XImY", year: "2024", rating: "Live" },
+            { title: "FIFA World Cup Highlights", poster: "https://image.tmdb.org/t/p/w500/mEhcjyv67SuE2TGY7vfVkCfnmNV.jpg", youtubeId: "VFWGdG_KJm8", year: "2022", rating: "Best of" },
+            { title: "Wimbledon 2023", poster: "https://image.tmdb.org/t/p/w500/rXEqUqn70RZinqDqKBQTJiLYhWR.jpg", youtubeId: "0P-f0kGOsaA", year: "2023", rating: "Tennis" },
+            { title: "F1 Racing", poster: "https://image.tmdb.org/t/p/w500/pFjRyLNhzssCRttJ9bRNa6l9bhd.jpg", youtubeId: "eWu5sPRqtxw", year: "2024", rating: "High Speed" }
+        ];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const grid = document.getElementById('sports-grid');
+            grid.innerHTML = sportsContent.map(item => createMovieHTML(item)).join('');
+        });
+    </script>
+</body>
+
+</html>

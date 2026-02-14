@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlimX | Stream Unlimited Movies & Shows</title>
+    <meta name="description"
+        content="Watch your favorite movies and shows on FlimX. Premium streaming experience with unique designs.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Individual Files in Root (As per user request for GitHub deployment) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="dark">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#" class="logo">FlimX</a>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="#">Sports</a></li>
+            <li><a href="#">My List</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="btn-icon" aria-label="Search"><i class="fas fa-search"></i></button>
+            <button class="btn-icon" id="theme-toggle" aria-label="Toggle Theme">🌙</button>
+            <button class="btn-icon" aria-label="Profile"><i class="fas fa-user-circle"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1920&q=80" alt="Hero Background">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-meta">Trending #1 in India</div>
+            <h1 class="hero-title">Interstellar</h1>
+            <p class="hero-desc">When Earth becomes uninhabitable, a team of ex-pilots and scientists is tasked with
+                finding a new home for mankind by traveling through a wormhole in space.</p>
+            <div class="hero-btns">
+                <button class="btn btn-play" onclick="playVideo('zSWdZVtXT7E')">
+                    <i class="fas fa-play"></i> Play Now
+                </button>
+                <button class="btn btn-more">
+                    <i class="fas fa-info-circle"></i> More Info
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content" id="rows-container">
+        <!-- Movie Rows will be injected here by script.js -->
+        <div style="text-align: center; padding: 50px;">
+            <i class="fas fa-spinner fa-spin fa-2x"></i>
+        </div>
+    </main>
+
+    <!-- Video Modal -->
+    <div class="modal" id="video-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <iframe id="player-iframe" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo">FlimX</a>
+                <p style="margin-top: 1rem; color: var(--text-secondary);">Your premium destination for world-class
+                    entertainment. Watch anywhere, cancel anytime.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Movies</a></li>
+                    <li><a href="#">TV Shows</a></li>
+                    <li><a href="#">Sports</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                    <a href="#" class="btn-icon"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="btn-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="btn-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FlimX Streaming. Built for Web Development Submission.</p>
+        </div>
+    </footer>
+
+    <!-- Script in Root -->
+    <script src="script.js"></script>
+</body>
+
+</html>
